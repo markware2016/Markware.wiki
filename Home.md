@@ -1,0 +1,2 @@
+## Markware project
+It is an open-souce operting system which contains only free software. It starts in December of 2015, when promoter of the project has read about Windows 10 that it includes a spyware. 
